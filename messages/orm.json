@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "Mana",
+    "news": "Oduu",
+    "reports": "Gabaasa",
+    "about": "Waa'ee Keenya",
+    "contact": "Nu Quunnamaa"
+  },
+  "home": {
+    "hero_title": "Komishinii Poolisii Mana Hidhaa",
+    "hero_subtitle": "Iftoominaa, Itti Gaafatamummaa fi Haqummaa",
+    "latest_news": "Oduu Haaraa",
+    "latest_reports": "Gabaasa Haaraa",
+    "view_all": "Hunda Ilaali"
+  },
+  "news": {
+    "title": "Oduu",
+    "featured": "Featured",
+    "latest_updates": "Latest Updates",
+    "read_more": "Read More",
+    "published_on": "Published on"
+  },
+  "reports": {
+    "title": "Gabaasa",
+    "download": "PDF Buufadhu"
+  },
+  "contact": {
+    "title": "Nu Quunnamaa",
+    "name": "Maqaa Guutuu",
+    "email": "Teessoo Imeelii",
+    "subject": "Mata Duree",
+    "message": "Ergaa",
+    "submit": "Ergaa Ergi",
+    "success": "Ergaan kee milkaa'inaan ergameera.",
+    "error": "Dogoggorri uumameera. Irra deebi'ii yaali."
+  },
+  "about": {
+    "title": "Waa'ee Komishinii"
+  }
+}
